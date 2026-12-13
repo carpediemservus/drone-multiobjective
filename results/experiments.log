@@ -1,0 +1,110 @@
+
+=== N=10 ===
+  bb     rep=0 t=   0.81s |F|=  8 {'nodes': 51472, 'pruned': 113954, 'complete': True, 'time': 0.8029745180000418, 'mst_cache': 950}
+  bb     rep=1 t=   0.87s |F|=  8 {'nodes': 51472, 'pruned': 113954, 'complete': True, 'time': 0.8567487020000044, 'mst_cache': 950}
+  bb     rep=2 t=   0.68s |F|=  8 {'nodes': 51472, 'pruned': 113954, 'complete': True, 'time': 0.6755516830000943, 'mst_cache': 950}
+  bb     rep=3 t=   0.95s |F|=  8 {'nodes': 51472, 'pruned': 113954, 'complete': True, 'time': 0.9394951169999786, 'mst_cache': 950}
+  bb     rep=4 t=   0.63s |F|=  8 {'nodes': 51472, 'pruned': 113954, 'complete': True, 'time': 0.6254672869999922, 'mst_cache': 950}
+  bb     memoria pico=126.1 KB
+  geo    rep=0 t=   0.01s |F|=  4 {'evaluated': 186}
+  geo    rep=1 t=   0.01s |F|=  4 {'evaluated': 186}
+  geo    rep=2 t=   0.01s |F|=  4 {'evaluated': 186}
+  geo    rep=3 t=   0.01s |F|=  3 {'evaluated': 186}
+  geo    rep=4 t=   0.01s |F|=  4 {'evaluated': 186}
+  geo    memoria pico=17.5 KB
+  sa     rep=0 t=   0.17s |F|= 10 {'evaluated': 20210}
+  sa     rep=1 t=   0.20s |F|=  8 {'evaluated': 20210}
+  sa     rep=2 t=   0.19s |F|=  9 {'evaluated': 20210}
+  sa     rep=3 t=   0.16s |F|=  8 {'evaluated': 20210}
+  sa     rep=4 t=   0.17s |F|=  7 {'evaluated': 20210}
+  sa     memoria pico=8.6 KB
+  nsga2  rep=0 t=   3.88s |F|=  7 {'evaluated': 19980, 'generations': 332}
+  nsga2  rep=1 t=   4.50s |F|=  9 {'evaluated': 19980, 'generations': 332}
+  nsga2  rep=2 t=   4.09s |F|= 10 {'evaluated': 19980, 'generations': 332}
+  nsga2  rep=3 t=   3.65s |F|=  7 {'evaluated': 19980, 'generations': 332}
+  nsga2  rep=4 t=   3.81s |F|=  9 {'evaluated': 19980, 'generations': 332}
+  nsga2  memoria pico=93.9 KB
+
+=== N=15 ===
+  bb     rep=0 t=  60.06s |F|= 31 {'nodes': 2092000, 'pruned': 5038661, 'complete': False, 'time': 60.03144906299997, 'mst_cache': 3669}
+  bb     rep=1 t=  60.06s |F|= 31 {'nodes': 2412000, 'pruned': 5861387, 'complete': False, 'time': 60.03200730100002, 'mst_cache': 3726}
+  bb     rep=2 t=  60.06s |F|= 31 {'nodes': 2330000, 'pruned': 5647416, 'complete': False, 'time': 60.02385643899993, 'mst_cache': 3699}
+  bb     rep=3 t=  60.07s |F|= 31 {'nodes': 2328000, 'pruned': 5641896, 'complete': False, 'time': 60.02425433799999, 'mst_cache': 3698}
+  bb     rep=4 t=  60.07s |F|= 31 {'nodes': 2362000, 'pruned': 5737374, 'complete': False, 'time': 60.035508386999936, 'mst_cache': 3712}
+  bb     memoria pico=340.5 KB
+  geo    rep=0 t=   0.03s |F|=  5 {'evaluated': 276}
+  geo    rep=1 t=   0.03s |F|=  5 {'evaluated': 276}
+  geo    rep=2 t=   0.03s |F|=  6 {'evaluated': 276}
+  geo    rep=3 t=   0.03s |F|=  5 {'evaluated': 276}
+  geo    rep=4 t=   0.03s |F|=  5 {'evaluated': 276}
+  geo    memoria pico=28.9 KB
+  sa     rep=0 t=   0.21s |F|= 27 {'evaluated': 20210}
+  sa     rep=1 t=   0.22s |F|= 32 {'evaluated': 20210}
+  sa     rep=2 t=   0.33s |F|= 42 {'evaluated': 20210}
+  sa     rep=3 t=   0.33s |F|= 14 {'evaluated': 20210}
+  sa     rep=4 t=   0.37s |F|= 37 {'evaluated': 20210}
+  sa     memoria pico=16.4 KB
+  nsga2  rep=0 t=   3.95s |F|= 45 {'evaluated': 19980, 'generations': 332}
+  nsga2  rep=1 t=   3.20s |F|= 35 {'evaluated': 19980, 'generations': 332}
+  nsga2  rep=2 t=   4.28s |F|= 43 {'evaluated': 19980, 'generations': 332}
+  nsga2  rep=3 t=   3.47s |F|= 48 {'evaluated': 19980, 'generations': 332}
+  nsga2  rep=4 t=   3.69s |F|= 44 {'evaluated': 19980, 'generations': 332}
+  nsga2  memoria pico=103.2 KB
+
+=== N=20 ===
+  bb     rep=0 t=  60.08s |F|= 20 {'nodes': 1556000, 'pruned': 9007578, 'complete': False, 'time': 60.016740534000064, 'mst_cache': 40139}
+  bb     rep=1 t=  60.16s |F|= 20 {'nodes': 1484000, 'pruned': 8522021, 'complete': False, 'time': 60.09246844300014, 'mst_cache': 39562}
+  bb     rep=2 t=  60.11s |F|= 20 {'nodes': 1490000, 'pruned': 8569533, 'complete': False, 'time': 60.04892193499995, 'mst_cache': 39657}
+  bb     rep=3 t=  60.18s |F|= 20 {'nodes': 1576000, 'pruned': 9145336, 'complete': False, 'time': 60.085406051000064, 'mst_cache': 40401}
+  bb     rep=4 t=  60.13s |F|= 20 {'nodes': 1612000, 'pruned': 9405397, 'complete': False, 'time': 60.06659127800003, 'mst_cache': 41329}
+  bb     memoria pico=1569.9 KB
+  geo    rep=0 t=   0.06s |F|=  4 {'evaluated': 366}
+  geo    rep=1 t=   0.06s |F|=  6 {'evaluated': 366}
+  geo    rep=2 t=   0.07s |F|=  4 {'evaluated': 366}
+  geo    rep=3 t=   0.06s |F|=  4 {'evaluated': 366}
+  geo    rep=4 t=   0.06s |F|=  6 {'evaluated': 366}
+  geo    memoria pico=46.6 KB
+  sa     rep=0 t=   0.22s |F|= 24 {'evaluated': 20210}
+  sa     rep=1 t=   0.21s |F|= 12 {'evaluated': 20210}
+  sa     rep=2 t=   0.28s |F|= 11 {'evaluated': 20210}
+  sa     rep=3 t=   0.35s |F|= 11 {'evaluated': 20210}
+  sa     rep=4 t=   0.35s |F|=  8 {'evaluated': 20210}
+  sa     memoria pico=13.1 KB
+  nsga2  rep=0 t=   3.67s |F|= 18 {'evaluated': 19980, 'generations': 332}
+  nsga2  rep=1 t=   3.63s |F|= 47 {'evaluated': 19980, 'generations': 332}
+  nsga2  rep=2 t=   3.73s |F|= 10 {'evaluated': 19980, 'generations': 332}
+  nsga2  rep=3 t=   3.33s |F|= 18 {'evaluated': 19980, 'generations': 332}
+  nsga2  rep=4 t=   4.77s |F|= 17 {'evaluated': 19980, 'generations': 332}
+  nsga2  memoria pico=108.4 KB
+
+=== N=25 ===
+  bb     rep=0 t=  60.17s |F|= 17 {'nodes': 3926000, 'pruned': 8086923, 'complete': False, 'time': 60.03217755100013, 'mst_cache': 3009}
+  bb     rep=1 t=  60.23s |F|= 22 {'nodes': 4048000, 'pruned': 8328726, 'complete': False, 'time': 60.02442128500002, 'mst_cache': 3594}
+  bb     rep=2 t=  60.27s |F|= 22 {'nodes': 4178000, 'pruned': 8738610, 'complete': False, 'time': 60.04763564099994, 'mst_cache': 4070}
+  bb     rep=3 t=  60.18s |F|= 22 {'nodes': 4188000, 'pruned': 8768254, 'complete': False, 'time': 60.05485654900008, 'mst_cache': 4105}
+  bb     rep=4 t=  60.25s |F|= 22 {'nodes': 4102000, 'pruned': 8503206, 'complete': False, 'time': 60.074426669999866, 'mst_cache': 3929}
+  bb     memoria pico=217.1 KB
+  geo    rep=0 t=   0.15s |F|=  6 {'evaluated': 456}
+  geo    rep=1 t=   0.15s |F|=  5 {'evaluated': 456}
+  geo    rep=2 t=   0.15s |F|=  5 {'evaluated': 456}
+  geo    rep=3 t=   0.15s |F|=  5 {'evaluated': 456}
+  geo    rep=4 t=   0.15s |F|=  5 {'evaluated': 456}
+  geo    memoria pico=68.2 KB
+  sa     rep=0 t=   0.35s |F|= 28 {'evaluated': 20210}
+  sa     rep=1 t=   0.33s |F|= 14 {'evaluated': 20210}
+  sa     rep=2 t=   0.32s |F|= 17 {'evaluated': 20210}
+  sa     rep=3 t=   0.34s |F|= 16 {'evaluated': 20210}
+  sa     rep=4 t=   0.30s |F|= 26 {'evaluated': 20210}
+  sa     memoria pico=19.0 KB
+  nsga2  rep=0 t=   3.83s |F|= 15 {'evaluated': 19980, 'generations': 332}
+  nsga2  rep=1 t=   3.87s |F|= 32 {'evaluated': 19980, 'generations': 332}
+  nsga2  rep=2 t=   3.76s |F|= 34 {'evaluated': 19980, 'generations': 332}
+  nsga2  rep=3 t=   4.01s |F|= 25 {'evaluated': 19980, 'generations': 332}
+  nsga2  rep=4 t=   4.20s |F|= 25 {'evaluated': 19980, 'generations': 332}
+  nsga2  memoria pico=112.0 KB
+N=10: frontera de referencia 8 puntos, HV3D=1.0629
+N=15: frontera de referencia 63 puntos, HV3D=0.9651
+N=20: frontera de referencia 25 puntos, HV3D=1.2957
+N=25: frontera de referencia 42 puntos, HV3D=1.2268
+
+Guardado /home/claude/drone-multiobjective/results/experiments.json y /home/claude/drone-multiobjective/results/summary.csv
